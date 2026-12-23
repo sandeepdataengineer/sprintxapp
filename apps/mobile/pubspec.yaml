@@ -1,0 +1,42 @@
+name: sprintx
+description: SprintX mobile application
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.10.7
+  flutter: '>=3.38.7'
+
+dependencies:
+  crypto: ^3.0.8
+  file_selector: ^1.0.4
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.0.3
+  flutter_svg: ^2.2.3
+  go_router: ^17.0.0
+  image_size_getter: ^2.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/fonts/Caveat-OFL.txt
+    - assets/fonts/Manrope-OFL.txt
+    - assets/fonts/Roboto_LICENSE.txt
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope.ttf
+    - family: Caveat
+      fonts:
+        - asset: assets/fonts/Caveat.ttf
+    # Flutter web otherwise downloads its default fallback font at startup.
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
